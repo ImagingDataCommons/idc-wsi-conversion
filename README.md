@@ -356,9 +356,19 @@ Offset tables are included for this collection.
 
 ## GDC ALCHEMIST-ALCH
 
-The SVS images were download from the GDC API, and TSV metadata retrieved from the [project-specific portal page](https://portal.gdc.cancer.gov/projects/HCMI-CMDC).
+The SVS images were download from the GDC API, and TSV metadata retrieved from the [project-specific portal page](https://portal.gdc.cancer.gov/projects/ALCHEMIST-ALCH).
 
 The ["alchemisttodcm.sh"](http://github.com/ImagingDataCommons/idc-wsi-conversion/blob/main/alchemisttodcm.sh) script performs the conversion.
+
+The identifier of the specimen (slide) was obtained from the supplied file name and used an index into the metadata table to obtain case and specimen identifiers and descriptors. All the staining was HE.
+
+Offset tables are included for this collection.
+
+## GDC CCG-CUPP
+
+The SVS images were download from the GDC API, and TSV metadata retrieved from the [project-specific portal page](https://portal.gdc.cancer.gov/projects/CCG-CUPP).
+
+The ["ccgcupptodcm.sh"](http://github.com/ImagingDataCommons/idc-wsi-conversion/blob/main/ccgcupptodcm.sh) script performs the conversion.
 
 The identifier of the specimen (slide) was obtained from the supplied file name and used an index into the metadata table to obtain case and specimen identifiers and descriptors. All the staining was HE.
 
